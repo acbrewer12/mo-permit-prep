@@ -331,7 +331,7 @@
       "id": "mo-ch01-020",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 7,
+      "page": 6,
       "category": "Documents, fees and renewal",
       "question": "Which of these is NOT acceptable proof of lawful status for a U.S. citizen?",
       "choices": [
@@ -501,7 +501,7 @@
       "id": "mo-ch01-030",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 10,
+      "page": 9,
       "category": "Documents, fees and renewal",
       "question": "When is a physician's statement required with a license application?",
       "choices": [
@@ -535,7 +535,7 @@
       "id": "mo-ch01-032",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 11,
+      "page": 10,
       "category": "Documents, fees and renewal",
       "question": "Which tests are required every time you renew your license?",
       "choices": [
@@ -620,7 +620,7 @@
       "id": "mo-ch01-037",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 15,
+      "page": 14,
       "category": "Licenses and permits",
       "question": "A parent or guardian may ask the state to deny a license to a driver under what age?",
       "choices": [
@@ -654,7 +654,7 @@
       "id": "mo-ch01-039",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 15,
       "category": "Graduated driver license (GDL)",
       "question": "Who must go through Missouri's Graduated Driver License (GDL) program?",
       "choices": [
@@ -671,7 +671,7 @@
       "id": "mo-ch01-040",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 8,
       "category": "Graduated driver license (GDL)",
       "question": "How long is an instruction permit valid?",
       "choices": [
@@ -688,7 +688,7 @@
       "id": "mo-ch01-041",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 15,
       "category": "Graduated driver license (GDL)",
       "question": "Under age 16 with an instruction permit, who may supervise you from the front seat?",
       "choices": [
@@ -705,7 +705,7 @@
       "id": "mo-ch01-042",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 15,
       "category": "Graduated driver license (GDL)",
       "question": "An under-16 permit driver may also drive with a licensed person who is at least what age, has three years of driving experience and has written parental permission?",
       "choices": [
@@ -722,7 +722,7 @@
       "id": "mo-ch01-043",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 15,
       "category": "Graduated driver license (GDL)",
       "question": "At age 16 or older with an instruction permit, who must ride in the front seat with you?",
       "choices": [
@@ -739,7 +739,7 @@
       "id": "mo-ch01-044",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 16,
+      "page": 15,
       "category": "Graduated driver license (GDL)",
       "question": "Who must wear seat belts when an instruction permit holder is driving?",
       "choices": [
@@ -824,7 +824,7 @@
       "id": "mo-ch01-049",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 17,
+      "page": 16,
       "category": "Graduated driver license (GDL)",
       "question": "During the first six months of an intermediate license, how many passengers under 19 who are not immediate family may ride with you?",
       "choices": [
@@ -841,7 +841,7 @@
       "id": "mo-ch01-050",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 17,
+      "page": 16,
       "category": "Graduated driver license (GDL)",
       "question": "After the first six months of an intermediate license, how many passengers under 19 who are not immediate family may ride with you?",
       "choices": [
@@ -858,7 +858,7 @@
       "id": "mo-ch01-051",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 17,
+      "page": 16,
       "category": "Graduated driver license (GDL)",
       "question": "Between what hours may an intermediate license holder NOT drive alone, except for school activities, work or emergencies?",
       "choices": [
@@ -875,7 +875,7 @@
       "id": "mo-ch01-052",
       "chapter": 1,
       "chapterTitle": "Your Driver License",
-      "page": 17,
+      "page": 16,
       "category": "Graduated driver license (GDL)",
       "question": "An intermediate license holder may drive between 1 and 5 a.m. without a school, work or emergency reason if accompanied by:",
       "choices": [
@@ -1011,7 +1011,7 @@
       "id": "mo-ch02-006",
       "chapter": 2,
       "chapterTitle": "The Driver Examination",
-      "page": 18,
+      "page": 19,
       "category": "The driver examination",
       "question": "What peripheral (side) vision is required?",
       "choices": [
@@ -1028,7 +1028,7 @@
       "id": "mo-ch02-007",
       "chapter": 2,
       "chapterTitle": "The Driver Examination",
-      "page": 18,
+      "page": 19,
       "category": "The driver examination",
       "question": "If your best corrected vision is worse than 20/160, what happens?",
       "choices": [
@@ -1521,7 +1521,7 @@
       "id": "mo-ch03-019",
       "chapter": 3,
       "chapterTitle": "Rules of the Road",
-      "page": 23,
+      "page": 24,
       "category": "Emergency vehicles and school buses",
       "question": "When do you NOT have to stop for a school bus with its red lights flashing?",
       "choices": [
@@ -1538,7 +1538,7 @@
       "id": "mo-ch03-020",
       "chapter": 3,
       "chapterTitle": "Rules of the Road",
-      "page": 23,
+      "page": 24,
       "category": "Emergency vehicles and school buses",
       "question": "After stopping for a school bus, when may you go?",
       "choices": [
@@ -1555,7 +1555,7 @@
       "id": "mo-ch03-021",
       "chapter": 3,
       "chapterTitle": "Rules of the Road",
-      "page": 23,
+      "page": 24,
       "category": "Emergency vehicles and school buses",
       "question": "How many points are added to your record for failing to stop for a school bus?",
       "choices": [
@@ -1572,7 +1572,7 @@
       "id": "mo-ch03-022",
       "chapter": 3,
       "chapterTitle": "Rules of the Road",
-      "page": 74,
+      "page": 24,
       "category": "Emergency vehicles and school buses",
       "question": "What is the license suspension for a third offense of failing to stop for a school bus within five years?",
       "choices": [
@@ -1644,13 +1644,13 @@
       "category": "Turns and signals",
       "question": "The hand signal with your left arm bent downward means:",
       "choices": [
-        "Stop or slow down",
+        "Stop",
         "Go ahead and pass",
         "Right turn",
         "Left turn"
       ],
       "answerIndex": 0,
-      "explanation": "A left arm bent down signals that you are stopping or slowing.",
+      "explanation": "The guide's hand signal pictures show a left arm bent downward for a stop.",
       "onClassFTest": true
     },
     {
@@ -2116,7 +2116,7 @@
       "id": "mo-ch04-017",
       "chapter": 4,
       "chapterTitle": "Sharing the Road",
-      "page": 32,
+      "page": 31,
       "category": "Sharing the road",
       "question": "Which direction must bicyclists and moped riders travel?",
       "choices": [
@@ -2150,7 +2150,7 @@
       "id": "mo-ch04-019",
       "chapter": 4,
       "chapterTitle": "Sharing the Road",
-      "page": 32,
+      "page": 33,
       "category": "Sharing the road",
       "question": "What is the top speed of a motorized bicycle (moped) as defined in Missouri?",
       "choices": [
@@ -2167,7 +2167,7 @@
       "id": "mo-ch04-020",
       "chapter": 4,
       "chapterTitle": "Sharing the Road",
-      "page": 32,
+      "page": 33,
       "category": "Sharing the road",
       "question": "Bicycle and moped brakes must be able to stop the vehicle within how many feet at 10 mph?",
       "choices": [
@@ -2252,7 +2252,7 @@
       "id": "mo-ch04-025",
       "chapter": 4,
       "chapterTitle": "Sharing the Road",
-      "page": 33,
+      "page": 34,
       "category": "Sharing the road",
       "question": "Which of these is NOT allowed when you meet a funeral procession?",
       "choices": [
@@ -2303,7 +2303,7 @@
       "id": "mo-ch04-028",
       "chapter": 4,
       "chapterTitle": "Sharing the Road",
-      "page": 35,
+      "page": 34,
       "category": "Sharing the road",
       "question": "What is the maximum penalty for littering in Missouri?",
       "choices": [
@@ -2371,7 +2371,7 @@
       "id": "mo-ch05-004",
       "chapter": 5,
       "chapterTitle": "Parking",
-      "page": 36,
+      "page": 35,
       "category": "Parking",
       "question": "Which of these is a legal place to park?",
       "choices": [
@@ -2388,7 +2388,7 @@
       "id": "mo-ch05-005",
       "chapter": 5,
       "chapterTitle": "Parking",
-      "page": 36,
+      "page": 35,
       "category": "Parking",
       "question": "Is it legal to park facing against traffic?",
       "choices": [
@@ -2422,7 +2422,7 @@
       "id": "mo-ch05-007",
       "chapter": 5,
       "chapterTitle": "Parking",
-      "page": 36,
+      "page": 35,
       "category": "Parking",
       "question": "When may you park in a handicapped space using a valid placard?",
       "choices": [
@@ -2507,7 +2507,7 @@
       "id": "mo-ch06-002",
       "chapter": 6,
       "chapterTitle": "Highway Driving",
-      "page": 37,
+      "page": 39,
       "category": "Highway driving",
       "question": "When entering a highway from an acceleration lane, you should:",
       "choices": [
@@ -2524,7 +2524,7 @@
       "id": "mo-ch06-003",
       "chapter": 6,
       "chapterTitle": "Highway Driving",
-      "page": 38,
+      "page": 39,
       "category": "Highway driving",
       "question": "You missed your exit on the interstate. What should you do?",
       "choices": [
@@ -2541,7 +2541,7 @@
       "id": "mo-ch06-004",
       "chapter": 6,
       "chapterTitle": "Highway Driving",
-      "page": 38,
+      "page": 39,
       "category": "Highway driving",
       "question": "Where should you begin slowing down when leaving a highway?",
       "choices": [
@@ -2558,7 +2558,7 @@
       "id": "mo-ch06-005",
       "chapter": 6,
       "chapterTitle": "Highway Driving",
-      "page": 39,
+      "page": 40,
       "category": "Highway driving",
       "question": "At a diverging diamond interchange (DDI), what is unusual about it?",
       "choices": [
@@ -2677,7 +2677,7 @@
       "id": "mo-ch07-005",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 43,
+      "page": 42,
       "category": "Pavement markings",
       "question": "The center marking on a four-lane road is usually:",
       "choices": [
@@ -2694,7 +2694,7 @@
       "id": "mo-ch07-006",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 43,
+      "page": 42,
       "category": "Pavement markings",
       "question": "Where should you stop when there is a white stop line at an intersection?",
       "choices": [
@@ -2830,7 +2830,7 @@
       "id": "mo-ch07-014",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 43,
       "category": "Traffic signals",
       "question": "A police officer is directing traffic at an intersection with a working signal. Whom do you obey?",
       "choices": [
@@ -2847,7 +2847,7 @@
       "id": "mo-ch07-015",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What shape is a stop sign?",
       "choices": [
@@ -2864,7 +2864,7 @@
       "id": "mo-ch07-016",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 49,
       "category": "Road signs",
       "question": "What shape is a yield sign?",
       "choices": [
@@ -2881,7 +2881,7 @@
       "id": "mo-ch07-017",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a diamond-shaped sign usually mean?",
       "choices": [
@@ -2898,7 +2898,7 @@
       "id": "mo-ch07-018",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "A pentagon (five-sided) sign marks:",
       "choices": [
@@ -2915,7 +2915,7 @@
       "id": "mo-ch07-019",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "A round sign means:",
       "choices": [
@@ -2932,9 +2932,9 @@
       "id": "mo-ch07-020",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
-      "question": "A pennant-shaped (sideways triangle) sign on the left side of the road marks:",
+      "question": "A pennant-shaped (sideways triangle) sign marks:",
       "choices": [
         "A merging lane",
         "A school zone",
@@ -2942,14 +2942,14 @@
         "A railroad crossing"
       ],
       "answerIndex": 2,
-      "explanation": "The pennant shape marks the start of a no-passing zone.",
+      "explanation": "The guide's sign shape chart lists the pennant as the no-passing-zone sign.",
       "onClassFTest": true
     },
     {
       "id": "mo-ch07-021",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "A vertical rectangle sign, such as a speed limit sign, is usually what kind of sign?",
       "choices": [
@@ -2966,7 +2966,7 @@
       "id": "mo-ch07-022",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "A horizontal rectangle sign is usually what kind of sign?",
       "choices": [
@@ -2983,7 +2983,7 @@
       "id": "mo-ch07-023",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a yellow sign usually mean?",
       "choices": [
@@ -3000,7 +3000,7 @@
       "id": "mo-ch07-024",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does an orange sign mean?",
       "choices": [
@@ -3017,7 +3017,7 @@
       "id": "mo-ch07-025",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a green sign show?",
       "choices": [
@@ -3034,7 +3034,7 @@
       "id": "mo-ch07-026",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a blue sign show?",
       "choices": [
@@ -3051,7 +3051,7 @@
       "id": "mo-ch07-027",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a brown sign show?",
       "choices": [
@@ -3068,7 +3068,7 @@
       "id": "mo-ch07-028",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "What does a yellow-green (fluorescent yellow-green) sign mean?",
       "choices": [
@@ -3085,7 +3085,7 @@
       "id": "mo-ch07-029",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 44,
+      "page": 45,
       "category": "Road signs",
       "question": "A red sign usually means:",
       "choices": [
@@ -3102,7 +3102,7 @@
       "id": "mo-ch07-030",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "What does a Stop Ahead warning sign tell you?",
       "choices": [
@@ -3119,7 +3119,7 @@
       "id": "mo-ch07-031",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "What does a Signal Ahead warning sign tell you?",
       "choices": [
@@ -3136,7 +3136,7 @@
       "id": "mo-ch07-032",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "The school crossing sign is being changed to what color over the next ten years?",
       "choices": [
@@ -3153,7 +3153,7 @@
       "id": "mo-ch07-033",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "What does an Added Lane sign mean?",
       "choices": [
@@ -3170,7 +3170,7 @@
       "id": "mo-ch07-034",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "What does a Merge sign mean?",
       "choices": [
@@ -3187,7 +3187,7 @@
       "id": "mo-ch07-035",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "What does an End Divided Roadway sign mean?",
       "choices": [
@@ -3204,7 +3204,7 @@
       "id": "mo-ch07-036",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 45,
+      "page": 46,
       "category": "Road signs",
       "question": "A Lane Ends/Merge Left sign appears and you are in the right lane. What must you do?",
       "choices": [
@@ -3221,7 +3221,7 @@
       "id": "mo-ch07-037",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "A curve warning sign means the recommended speed for the curve is:",
       "choices": [
@@ -3238,7 +3238,7 @@
       "id": "mo-ch07-038",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "A Reverse Turn sign warns of two turns in opposite directions. What is the recommended maximum speed?",
       "choices": [
@@ -3255,7 +3255,7 @@
       "id": "mo-ch07-039",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "A small plate under a curve or turn sign shows 35 mph. What is it?",
       "choices": [
@@ -3272,7 +3272,7 @@
       "id": "mo-ch07-040",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "Chevron signs at a curve are used to:",
       "choices": [
@@ -3289,7 +3289,7 @@
       "id": "mo-ch07-041",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "A reflective orange triangle on the back of a vehicle means the vehicle is traveling:",
       "choices": [
@@ -3306,7 +3306,7 @@
       "id": "mo-ch07-042",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 47,
       "category": "Road signs",
       "question": "What does a Soft Shoulder sign mean?",
       "choices": [
@@ -3323,7 +3323,7 @@
       "id": "mo-ch07-043",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 48,
       "category": "Road signs",
       "question": "A T Intersection Ahead sign means:",
       "choices": [
@@ -3340,7 +3340,7 @@
       "id": "mo-ch07-044",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 46,
+      "page": 48,
       "category": "Road signs",
       "question": "What does a Side Road Railroad Crossing sign warn you about?",
       "choices": [
@@ -3357,7 +3357,7 @@
       "id": "mo-ch07-045",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 48,
       "category": "Road signs",
       "question": "What does a red circle with a red slash over a symbol mean?",
       "choices": [
@@ -3374,7 +3374,7 @@
       "id": "mo-ch07-046",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "What colors are a stop sign?",
       "choices": [
@@ -3391,7 +3391,7 @@
       "id": "mo-ch07-047",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "At a stop sign with a stop line that is past the sign, where must you stop?",
       "choices": [
@@ -3408,7 +3408,7 @@
       "id": "mo-ch07-048",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "At a stop sign with no stop line or crosswalk, where should you stop?",
       "choices": [
@@ -3425,7 +3425,7 @@
       "id": "mo-ch07-049",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "What does a yield sign require you to do?",
       "choices": [
@@ -3442,7 +3442,7 @@
       "id": "mo-ch07-050",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "You see a Wrong Way sign facing you. What happened, and what should you do?",
       "choices": [
@@ -3459,7 +3459,7 @@
       "id": "mo-ch07-051",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 47,
+      "page": 49,
       "category": "Road signs",
       "question": "What do lane control signs tell you?",
       "choices": [
@@ -3476,7 +3476,7 @@
       "id": "mo-ch07-052",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "What does a posted speed limit mean?",
       "choices": [
@@ -3493,7 +3493,7 @@
       "id": "mo-ch07-053",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "What is the minimum speed on Missouri interstate highways under normal conditions?",
       "choices": [
@@ -3510,7 +3510,7 @@
       "id": "mo-ch07-054",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "Unless posted otherwise, what is the speed limit in a Missouri city, town or village?",
       "choices": [
@@ -3527,7 +3527,7 @@
       "id": "mo-ch07-055",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "Unless posted otherwise, what is the maximum speed on a Missouri lettered road (such as Route AA)?",
       "choices": [
@@ -3544,7 +3544,7 @@
       "id": "mo-ch07-056",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "Unless posted otherwise, what is the maximum speed on a rural expressway?",
       "choices": [
@@ -3561,7 +3561,7 @@
       "id": "mo-ch07-057",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "Unless posted otherwise, what is the maximum speed on an interstate inside an urbanized area?",
       "choices": [
@@ -3578,7 +3578,7 @@
       "id": "mo-ch07-058",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 48,
+      "page": 50,
       "category": "Road signs",
       "question": "What does a Keep Right sign mean?",
       "choices": [
@@ -3595,7 +3595,7 @@
       "id": "mo-ch07-059",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 49,
+      "page": 50,
       "category": "Road signs",
       "question": "What does the round yellow advance warning sign with an X and RR mean?",
       "choices": [
@@ -3612,7 +3612,7 @@
       "id": "mo-ch07-060",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 49,
+      "page": 50,
       "category": "Road signs",
       "question": "Why should you avoid shifting gears while crossing railroad tracks?",
       "choices": [
@@ -3629,7 +3629,7 @@
       "id": "mo-ch07-061",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 49,
+      "page": 50,
       "category": "Road signs",
       "question": "When should you start to cross railroad tracks?",
       "choices": [
@@ -3646,7 +3646,7 @@
       "id": "mo-ch07-062",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 50,
+      "page": 51,
       "category": "Road signs",
       "question": "A white X-shaped crossbuck sign at a railroad crossing has the same meaning as:",
       "choices": [
@@ -3663,7 +3663,7 @@
       "id": "mo-ch07-063",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 50,
+      "page": 51,
       "category": "Road signs",
       "question": "What does the sign under a railroad crossbuck tell you?",
       "choices": [
@@ -3680,7 +3680,7 @@
       "id": "mo-ch07-064",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 50,
+      "page": 51,
       "category": "Road signs",
       "question": "When the red lights are flashing or the gate is down at a railroad crossing, how far from the tracks must you stop?",
       "choices": [
@@ -3697,7 +3697,7 @@
       "id": "mo-ch07-065",
       "chapter": 7,
       "chapterTitle": "Pavement Markings, Signals and Signs",
-      "page": 50,
+      "page": 51,
       "category": "Road signs",
       "question": "The train has passed but the crossing lights are still flashing and there are two tracks. What should you do?",
       "choices": [
@@ -4020,7 +4020,7 @@
       "id": "mo-ch08-006",
       "chapter": 8,
       "chapterTitle": "Everyday Driving",
-      "page": 56,
+      "page": 55,
       "category": "Seat belts and child safety",
       "question": "Under Missouri's seat belt law, who must wear a seat belt in a passenger vehicle?",
       "choices": [
@@ -4037,7 +4037,7 @@
       "id": "mo-ch08-007",
       "chapter": 8,
       "chapterTitle": "Everyday Driving",
-      "page": 56,
+      "page": 55,
       "category": "Seat belts and child safety",
       "question": "When an intermediate license holder is driving, who must be buckled up?",
       "choices": [
@@ -4054,7 +4054,7 @@
       "id": "mo-ch08-008",
       "chapter": 8,
       "chapterTitle": "Everyday Driving",
-      "page": 56,
+      "page": 55,
       "category": "Seat belts and child safety",
       "question": "A child who is less than four years old must ride in:",
       "choices": [
@@ -4071,7 +4071,7 @@
       "id": "mo-ch08-009",
       "chapter": 8,
       "chapterTitle": "Everyday Driving",
-      "page": 56,
+      "page": 55,
       "category": "Seat belts and child safety",
       "question": "A child who weighs less than 40 pounds must ride in:",
       "choices": [
@@ -4802,7 +4802,7 @@
       "id": "mo-ch09-011",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 63,
+      "page": 62,
       "category": "Special conditions and emergencies",
       "question": "Your tires are spinning on snow. What can you spread around the wheels to help?",
       "choices": [
@@ -4819,7 +4819,7 @@
       "id": "mo-ch09-012",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 64,
+      "page": 63,
       "category": "Special conditions and emergencies",
       "question": "When is the road especially slick after rain begins?",
       "choices": [
@@ -4836,7 +4836,7 @@
       "id": "mo-ch09-013",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 64,
+      "page": 63,
       "category": "Special conditions and emergencies",
       "question": "Hydroplaning can happen at any speed over:",
       "choices": [
@@ -4853,7 +4853,7 @@
       "id": "mo-ch09-014",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 64,
+      "page": 63,
       "category": "Special conditions and emergencies",
       "question": "If you think your car is hydroplaning, what should you do?",
       "choices": [
@@ -4904,7 +4904,7 @@
       "id": "mo-ch09-017",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 65,
+      "page": 64,
       "category": "Special conditions and emergencies",
       "question": "Which headlights should you use in fog?",
       "choices": [
@@ -4921,7 +4921,7 @@
       "id": "mo-ch09-018",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 65,
+      "page": 64,
       "category": "Special conditions and emergencies",
       "question": "Fog becomes so thick that you cannot see. What should you do?",
       "choices": [
@@ -4938,7 +4938,7 @@
       "id": "mo-ch09-019",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 65,
+      "page": 64,
       "category": "Special conditions and emergencies",
       "question": "What is the most important rule in any driving emergency?",
       "choices": [
@@ -4955,7 +4955,7 @@
       "id": "mo-ch09-020",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 65,
+      "page": 64,
       "category": "Special conditions and emergencies",
       "question": "Your brake pedal suddenly sinks to the floor. What should you do first?",
       "choices": [
@@ -4972,7 +4972,7 @@
       "id": "mo-ch09-021",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 65,
+      "page": 64,
       "category": "Special conditions and emergencies",
       "question": "Pumping the brakes did not help after brake failure. What should you do next?",
       "choices": [
@@ -4989,7 +4989,7 @@
       "id": "mo-ch09-022",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "You have a tire blowout. What should you do?",
       "choices": [
@@ -5006,7 +5006,7 @@
       "id": "mo-ch09-023",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "Your right wheels run off the pavement. What should you do?",
       "choices": [
@@ -5023,7 +5023,7 @@
       "id": "mo-ch09-024",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "Your accelerator is stuck. What should you do first?",
       "choices": [
@@ -5040,7 +5040,7 @@
       "id": "mo-ch09-025",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "Your headlights suddenly go out at night. What should you try first?",
       "choices": [
@@ -5057,7 +5057,7 @@
       "id": "mo-ch09-026",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "Your hood suddenly flies open while driving. What should you do?",
       "choices": [
@@ -5074,7 +5074,7 @@
       "id": "mo-ch09-027",
       "chapter": 9,
       "chapterTitle": "Driving in Special Conditions",
-      "page": 66,
+      "page": 65,
       "category": "Special conditions and emergencies",
       "question": "A vehicle is coming at you head-on in your lane. What should you do?",
       "choices": [
@@ -5176,7 +5176,7 @@
       "id": "mo-ch10-003",
       "chapter": 10,
       "chapterTitle": "Alcohol, Drugs and Driving",
-      "page": 67,
+      "page": 71,
       "category": "Alcohol and drugs",
       "question": "What BAC level makes it illegal for an adult (21 or older) to drive a non-commercial vehicle?",
       "choices": [
@@ -5271,7 +5271,7 @@
         "A one-year revocation"
       ],
       "answerIndex": 1,
-      "explanation": "A first offense brings a 90-day suspension, and you may be eligible for a restricted driving privilege.",
+      "explanation": "A first offense brings a 90-day suspension, and you may be eligible for a 90-day or 60-day restricted driving privilege.",
       "onClassFTest": true
     },
     {
@@ -5288,7 +5288,7 @@
         "A five-year license denial"
       ],
       "answerIndex": 3,
-      "explanation": "A second offense is a one-year revocation, but a second offense within five years is a five-year denial.",
+      "explanation": "A second offense is a one-year revocation, but a second offense within five years is a five-year denial. Only a BAC conviction dated August 28, 2009 or later counts toward the five-year denial.",
       "onClassFTest": true
     },
     {
@@ -5397,7 +5397,7 @@
       "id": "mo-ch10-016",
       "chapter": 10,
       "chapterTitle": "Alcohol, Drugs and Driving",
-      "page": 70,
+      "page": 69,
       "category": "Alcohol and drugs",
       "question": "After a DWI or BAC action, how long must you keep proof of insurance (SR-22) on file?",
       "choices": [
@@ -5482,7 +5482,7 @@
       "id": "mo-ch10-021",
       "chapter": 10,
       "chapterTitle": "Alcohol, Drugs and Driving",
-      "page": 71,
+      "page": 70,
       "category": "Alcohol and drugs",
       "question": "For at least how long must a required ignition interlock stay installed after reinstatement?",
       "choices": [
@@ -5499,7 +5499,7 @@
       "id": "mo-ch10-022",
       "chapter": 10,
       "chapterTitle": "Alcohol, Drugs and Driving",
-      "page": 71,
+      "page": 70,
       "category": "Alcohol and drugs",
       "question": "If you are convicted of not having a required ignition interlock, what happens to your driving privilege?",
       "choices": [
@@ -6927,7 +6927,7 @@
       "id": "mo-ch15-010",
       "chapter": 15,
       "chapterTitle": "Commercial Vehicles",
-      "page": 91,
+      "page": 90,
       "category": "Commercial vehicles (Class E only)",
       "question": "How should a truck driver deal with a tailgater?",
       "choices": [
@@ -7080,7 +7080,7 @@
       "id": "mo-ch16-009",
       "chapter": 16,
       "chapterTitle": "Distracted Driving",
-      "page": 92,
+      "page": 93,
       "category": "Distracted driving",
       "question": "Looking at a crash scene as you drive past is:",
       "choices": [

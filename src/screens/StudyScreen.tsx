@@ -14,7 +14,7 @@ export function StudyScreen() {
 
   return (
     <>
-      <ScreenHeader title="Study by chapter" back="#/" />
+      <ScreenHeader title="Study by chapter" />
       <main className="screen" id="main">
         <p className="muted">Pick a chapter, or narrow it to one topic. You’ll see right away if each answer is right.</p>
         <a className="btn btn--ghost btn--block" href={href({ name: 'session', mode: 'chapter' })}>

@@ -26,7 +26,8 @@ export function ScreenHeader({ title, subtitle, back, right, big }: Props) {
           ) : (
             <span className="brand">
               <Icon name="car" size={24} />
-              <span>MO Permit Prep</span>
+              {/* Tab screens (no back button) show their own title, so only Home spells out the app name. */}
+              {big && <span>MO Permit Prep</span>}
             </span>
           )}
           {!big && <h1 className="screen-header__title">{title}</h1>}

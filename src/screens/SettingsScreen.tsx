@@ -48,7 +48,7 @@ export function SettingsScreen() {
 
   return (
     <>
-      <ScreenHeader title="Settings" back="#/" />
+      <ScreenHeader title="Settings" />
       <main className="screen" id="main">
         <section className="card settings">
           <Segmented legend="Appearance" name="theme" options={THEMES} value={settings.theme} onChange={(theme) => update({ theme })} />

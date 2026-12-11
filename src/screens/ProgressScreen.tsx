@@ -19,7 +19,7 @@ export function ProgressScreen() {
 
   return (
     <>
-      <ScreenHeader title="Progress" back="#/" />
+      <ScreenHeader title="Progress" />
       <main className="screen" id="main">
         {s.answered === 0 && !progress.tests.length ? (
           <EmptyState icon="chart" title="No progress yet">
