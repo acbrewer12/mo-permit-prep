@@ -14,3 +14,11 @@ export function writeJSON(key: string, value: unknown): void {
     /* storage full or blocked: progress just won't persist */
   }
 }
+
+export function removeKey(key: string): void {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    /* ignore */
+  }
+}

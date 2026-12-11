@@ -6,13 +6,16 @@ interface Props {
   subtitle?: ReactNode;
   /** Shows a back button that goes to this hash, or history back. */
   back?: string | true;
+  /** Runs instead of the default back action, e.g. to confirm before leaving. */
+  onBack?: () => void;
   right?: ReactNode;
   big?: boolean;
 }
 
-export function ScreenHeader({ title, subtitle, back, right, big }: Props) {
+export function ScreenHeader({ title, subtitle, back, onBack, right, big }: Props) {
   const goBack = () => {
-    if (back === true) window.history.back();
+    if (onBack) onBack();
+    else if (back === true) window.history.back();
     else if (back) window.location.hash = back;
   };
   return (

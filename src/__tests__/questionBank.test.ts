@@ -55,6 +55,11 @@ describe('practice test', () => {
     }
   });
 
+  it('leaves out commercial questions even when that chapter is turned on', () => {
+    const pool = activePool(all, true);
+    for (let i = 0; i < 200; i++) expect(buildPracticeTest(pool).every((q) => q.onClassFTest)).toBe(true);
+  });
+
   it('pass mark is 20 of 25', () => expect(PASS_SCORE).toBe(20));
 });
 

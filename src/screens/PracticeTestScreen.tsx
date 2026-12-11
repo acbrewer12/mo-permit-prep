@@ -2,6 +2,7 @@ import { useCallback, useState } from 'react';
 import { ScreenHeader } from '../components/ScreenHeader';
 import { SessionBar } from '../components/SessionBar';
 import { QuestionCard } from '../components/QuestionCard';
+import { ConfirmDialog } from '../components/ConfirmDialog';
 import { Icon } from '../components/Icon';
 import { useQuestionBank } from '../hooks/useQuestionBank';
 import { useProgress } from '../hooks/useProgress';
@@ -27,6 +28,12 @@ function PracticeTest({ questions, onAgain }: { questions: ReturnType<typeof bui
   const quiz = useQuiz(questions);
   const [finished, setFinished] = useState<number | null>(null);
   const { elapsed, read } = useStopwatch(finished === null);
+  const [leaving, setLeaving] = useState(false);
+  // Ask before throwing away a test that has started.
+  const askLeave = () => {
+    if (quiz.index === 0 && !quiz.selected) window.location.hash = '#/';
+    else setLeaving(true);
+  };
 
   const advance = useCallback(() => {
     if (!quiz.selected || !quiz.current) return;
@@ -55,7 +62,7 @@ function PracticeTest({ questions, onAgain }: { questions: ReturnType<typeof bui
   const isLast = quiz.index === quiz.items.length - 1;
   return (
     <>
-      <ScreenHeader title="Practice test" back="#/" />
+      <ScreenHeader title="Practice test" back="#/" onBack={askLeave} />
       <main className="screen" id="main">
         <SessionBar
           index={quiz.index}
@@ -73,6 +80,17 @@ function PracticeTest({ questions, onAgain }: { questions: ReturnType<typeof bui
             <Icon name={isLast ? 'check' : 'next'} size={20} />
           </button>
         </div>
+        <ConfirmDialog
+          open={leaving}
+          title="Leave this test?"
+          body="Your answers so far won’t be saved, and the test won’t count toward your score."
+          confirmLabel="Leave test"
+          onCancel={() => setLeaving(false)}
+          onConfirm={() => {
+            setLeaving(false);
+            window.location.hash = '#/';
+          }}
+        />
       </main>
     </>
   );

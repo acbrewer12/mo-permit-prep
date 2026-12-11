@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { PreparedQuestion, Question } from '../types';
-import { prepareAll } from '../data/shuffle';
+import { prepare, prepareAll } from '../data/shuffle';
 
 export interface AnswerRecord {
   pq: PreparedQuestion;
@@ -8,17 +8,40 @@ export interface AnswerRecord {
   correct: boolean;
 }
 
+/** A session saved part-way, so it can pick up where you left off. */
+export interface SavedSession {
+  /** Question ids in the order they were shown. */
+  order: string[];
+  answers: { id: string; chosen: string; correct: boolean }[];
+}
+
+/** Use a saved session only if it covers exactly these questions. */
+function usable(questions: readonly Question[], saved?: SavedSession | null): saved is SavedSession {
+  if (!saved || saved.order.length !== questions.length || saved.answers.length >= saved.order.length) return false;
+  const ids = new Set(questions.map((q) => q.id));
+  return saved.order.every((id) => ids.has(id)) && saved.answers.every((a, i) => a.id === saved.order[i]);
+}
+
 /**
  * Runs one session over a fixed set of questions. Order and choices are shuffled
- * once when the session starts (and again on restart).
+ * once when the session starts (and again on restart). A saved session restores
+ * the question order and the answers given so far.
  */
-export function useQuiz(questions: readonly Question[]) {
+export function useQuiz(questions: readonly Question[], saved?: SavedSession | null) {
   const [seed, setSeed] = useState(0);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  const items = useMemo(() => prepareAll(questions), [questions, seed]);
-  const [index, setIndex] = useState(0);
+  const [resume] = useState(() => (usable(questions, saved) ? saved : null));
+  const items = useMemo(() => {
+    if (resume && seed === 0) {
+      const byId = new Map(questions.map((q) => [q.id, q]));
+      return resume.order.map((id) => prepare(byId.get(id)!));
+    }
+    return prepareAll(questions);
+  }, [questions, seed, resume]);
+  const [index, setIndex] = useState(() => resume?.answers.length ?? 0);
   const [selected, setSelected] = useState<string | null>(null);
-  const [answers, setAnswers] = useState<AnswerRecord[]>([]);
+  const [answers, setAnswers] = useState<AnswerRecord[]>(() =>
+    resume ? resume.answers.map((a, i) => ({ pq: items[i], chosen: a.chosen, correct: a.correct })) : [],
+  );
 
   const current = items[index] as PreparedQuestion | undefined;
   const done = items.length > 0 && index >= items.length;
@@ -46,7 +69,7 @@ export function useQuiz(questions: readonly Question[]) {
     setAnswers([]);
   }, []);
 
-  return { items, index, current, done, selected, setSelected, answers, commit, next, restart };
+  return { items, index, current, done, selected, setSelected, answers, commit, next, restart, resumed: resume !== null && seed === 0 };
 }
 
 /** Move focus to the question heading when the question changes (helps screen readers and keyboards). */

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Question } from '../types';
 import { ScreenHeader } from '../components/ScreenHeader';
 import { SessionBar } from '../components/SessionBar';
@@ -8,7 +8,8 @@ import { EmptyState } from '../components/EmptyState';
 import { Icon } from '../components/Icon';
 import { useQuestionBank } from '../hooks/useQuestionBank';
 import { useProgress } from '../hooks/useProgress';
-import { useAnswerKeys, useFocusQuestion, useQuiz, useRevealAction } from '../hooks/useQuiz';
+import { useAnswerKeys, useFocusQuestion, useQuiz, useRevealAction, type SavedSession } from '../hooks/useQuiz';
+import { readJSON, removeKey, writeJSON } from '../lib/storage';
 import type { SessionMode } from '../hooks/useRoute';
 import { chapterQuestions, roadSignQuestions } from '../data/selection';
 import { sample } from '../data/shuffle';
@@ -66,13 +67,41 @@ export function SessionScreen({ mode, chapter, category }: Props) {
       </>
     );
   }
-  return <Session key={round} title={title} questions={questions} onAgain={() => setRound((r) => r + 1)} back={mode === 'chapter' ? '#/study' : '#/'} />;
+  // Chapter study (including all chapters) can be long, so it remembers where you left off.
+  const saveKey = mode === 'chapter' ? `mo-permit:session:chapter:${chapter ?? 'all'}:${category ?? 'all'}` : undefined;
+  return (
+    <Session
+      key={round}
+      title={title}
+      questions={questions}
+      saveKey={saveKey}
+      onAgain={() => {
+        if (saveKey) removeKey(saveKey);
+        setRound((r) => r + 1);
+      }}
+      back={mode === 'chapter' ? '#/study' : '#/'}
+    />
+  );
 }
 
-function Session({ title, questions, onAgain, back }: { title: string; questions: Question[]; onAgain: () => void; back: string }) {
+function Session({ title, questions, onAgain, back, saveKey }: { title: string; questions: Question[]; onAgain: () => void; back: string; saveKey?: string }) {
   const { answer } = useProgress();
-  const quiz = useQuiz(questions);
+  const [saved] = useState(() => (saveKey ? readJSON<SavedSession | null>(saveKey, null) : null));
+  const quiz = useQuiz(questions, saved);
   const revealed = quiz.selected !== null;
+
+  // Save after every answer; forget the session once it's finished.
+  useEffect(() => {
+    if (!saveKey) return;
+    if (quiz.done || quiz.answers.length === 0) {
+      if (quiz.done) removeKey(saveKey);
+      return;
+    }
+    writeJSON(saveKey, {
+      order: quiz.items.map((i) => i.question.id),
+      answers: quiz.answers.map((a) => ({ id: a.pq.question.id, chosen: a.chosen, correct: a.correct })),
+    } satisfies SavedSession);
+  }, [saveKey, quiz.done, quiz.items, quiz.answers]);
 
   const pick = useCallback(
     (c: string) => {
@@ -121,6 +150,12 @@ function Session({ title, questions, onAgain, back }: { title: string; questions
       <ScreenHeader title={title} back={back} />
       <main className="screen" id="main">
         <SessionBar index={quiz.index} total={quiz.items.length} extra={<span className="muted">{right} right</span>} />
+        {quiz.resumed && quiz.index > 0 && (
+          <p className="resume-note small">
+            <span className="muted">Picked up where you left off.</span>
+            <button type="button" className="link link-btn" onClick={onAgain}>Start over</button>
+          </p>
+        )}
         <QuestionCard pq={quiz.current} selected={quiz.selected} revealed={revealed} onSelect={pick} />
         <div className="action-bar">
           {revealed ? (
